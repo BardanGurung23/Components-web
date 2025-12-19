@@ -1,7 +1,8 @@
 import Navbar from "./components/Navbar";
 import Orb from "./components/Orb";
 import TrueFocus from "./components/TrueFocus";
-import { dog } from "./constants";
+import ZoomOut from "./components/zoomout/index";
+
 const App = () => {
   return (
     <>
@@ -52,9 +53,7 @@ const App = () => {
           </div>
         </section>
         <TrueFocus />
-        <div>
-          <h1 className="text-white">{dog.name}</h1>
-        </div>
+        <ZoomOut />
       </main>
     </>
   );
